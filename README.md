@@ -145,3 +145,19 @@ mvn clean compile exec:java
 ```
 
 The benchmark output is printed to the console and written to the `results` directory.
+
+## Concurrent workload results
+
+The concurrent workload ran for 30 seconds at each client level.
+
+The workload used an approximate 80% read and 20% write mix.
+
+| Clients | Successful operations | Failed operations | Queries/second |
+|---:|---:|---:|---:|
+| 1 | 67 | 0 | 2.220 |
+| 10 | 686 | 0 | 21.691 |
+| 40 | 3,484 | 0 | 112.696 |
+
+The concurrency benchmark reported zero failed operations in this run.
+
+Latency was measured from the Java client and includes the network round trip to CognoDB Cloud.
