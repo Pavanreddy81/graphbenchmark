@@ -1,0 +1,6 @@
+"database","dataset","workload","iterations","p50_ms","p95_ms","min_ms","max_ms"
+"CognoDB","SNAP soc-Pokec subset","point_lookup","100","530.876","639.142","258.870","977.472"
+"CognoDB","SNAP soc-Pokec subset","one_hop_traversal","100","522.751","590.293","259.576","694.701"
+"CognoDB","SNAP soc-Pokec subset","two_hop_traversal","100","531.477","624.168","259.356","5824.317"
+"CognoDB","SNAP soc-Pokec subset","three_hop_traversal","100","528.888","639.256","258.892","971.726"
+"CognoDB","SNAP soc-Pokec subset","aggregation","100","527.608","596.318","258.485","706.518"
