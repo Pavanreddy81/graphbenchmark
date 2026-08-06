@@ -1,0 +1,6 @@
+"database","workload","iterations","p50_ms","p95_ms","min_ms","max_ms","load_seconds","node_throughput_per_second","relationship_throughput_per_second"
+"CognoDB","point_lookup","100","316.514","614.304","258.368","1055.585","46.131","216.775","2167.755"
+"CognoDB","one_hop_traversal","100","546.510","632.322","266.060","1123.338","46.131","216.775","2167.755"
+"CognoDB","two_hop_traversal","100","549.986","600.557","261.359","716.331","46.131","216.775","2167.755"
+"CognoDB","three_hop_traversal","100","555.140","909.567","270.936","1842.087","46.131","216.775","2167.755"
+"CognoDB","aggregation","100","561.955","714.514","318.649","1070.079","46.131","216.775","2167.755"
