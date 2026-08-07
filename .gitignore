@@ -3,4 +3,6 @@ target/
 *.class
 .idea/
 .vscode/
-data/
+data/neo4j-data/
+hs_err_pid*.log
+replay_pid*.log
