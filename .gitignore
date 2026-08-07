@@ -1,8 +1,5 @@
-target/
-.env
-*.class
-.idea/
-.vscode/
-data/neo4j-data/
+﻿data/
+neo4j-data/
 hs_err_pid*.log
 replay_pid*.log
+target/
