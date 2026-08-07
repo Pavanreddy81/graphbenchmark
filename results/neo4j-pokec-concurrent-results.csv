@@ -1,0 +1,2 @@
+database,dataset,workload,threads,operations,successful_operations,failed_operations,duration_seconds,throughput_qps,p50_ms,p95_ms
+Neo4j,SNAP soc-Pokec subset,concurrent_read_write,10,500,500,0,15.975,31.299,165.338,604.098
