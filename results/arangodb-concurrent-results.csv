@@ -1,0 +1,2 @@
+database,threads,operations,successful_operations,failed_operations,duration_seconds,throughput_qps,p50_ms,p95_ms
+ArangoDB,10,500,500,0,4.513,110.779,34.479,231.419

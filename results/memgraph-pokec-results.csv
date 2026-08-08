@@ -1,0 +1,6 @@
+"database","dataset","workload","iterations","p50_ms","p95_ms","min_ms","max_ms"
+"Memgraph","SNAP soc-Pokec subset","point_lookup","100","12.453","22.334","6.932","39.247"
+"Memgraph","SNAP soc-Pokec subset","one_hop_traversal","100","10.158","20.500","5.070","44.136"
+"Memgraph","SNAP soc-Pokec subset","two_hop_traversal","100","16.895","74.527","6.215","397.329"
+"Memgraph","SNAP soc-Pokec subset","three_hop_traversal","100","14.065","78.919","3.931","516.140"
+"Memgraph","SNAP soc-Pokec subset","aggregation","100","44.724","163.890","19.110","283.247"

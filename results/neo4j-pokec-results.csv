@@ -1,0 +1,6 @@
+"database","dataset","workload","iterations","p50_ms","p95_ms","min_ms","max_ms"
+"Neo4j","SNAP soc-Pokec subset","point_lookup","100","18.175","40.951","12.178","225.430"
+"Neo4j","SNAP soc-Pokec subset","one_hop_traversal","100","43.526","203.921","13.926","542.863"
+"Neo4j","SNAP soc-Pokec subset","two_hop_traversal","100","19.100","63.103","11.466","217.991"
+"Neo4j","SNAP soc-Pokec subset","three_hop_traversal","100","15.990","36.523","10.657","296.864"
+"Neo4j","SNAP soc-Pokec subset","aggregation","100","17.771","52.515","9.420","443.655"

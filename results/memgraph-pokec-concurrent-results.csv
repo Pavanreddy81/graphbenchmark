@@ -1,0 +1,2 @@
+database,dataset,workload,threads,operations,successful_operations,failed_operations,duration_seconds,throughput_qps,p50_ms,p95_ms
+Memgraph,SNAP soc-Pokec subset,concurrent_read_write,10,500,500,0,4.907,101.891,62.778,181.908

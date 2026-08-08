@@ -1,5 +1,12 @@
 target/
-.env
-*.class
 .idea/
 .vscode/
+*.iml
+.env
+.env.*
+secrets/
+credentials/
+*.pem
+*.key
+
+data/*.txt

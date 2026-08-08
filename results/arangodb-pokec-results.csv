@@ -1,0 +1,6 @@
+database,dataset,workload,iterations,p50_ms,p95_ms,min_ms,max_ms
+ArangoDB,SNAP soc-Pokec subset,point_lookup,100,21.508,43.712,4.952,109.927
+ArangoDB,SNAP soc-Pokec subset,one_hop_traversal,100,6.430,8.812,5.085,46.615
+ArangoDB,SNAP soc-Pokec subset,two_hop_traversal,100,6.001,15.838,4.865,132.548
+ArangoDB,SNAP soc-Pokec subset,three_hop_traversal,100,6.396,16.257,4.730,435.191
+ArangoDB,SNAP soc-Pokec subset,aggregation,100,23.760,84.337,15.507,100.843

@@ -1,0 +1,6 @@
+database,dataset,workload,iterations,p50_ms,p95_ms,min_ms,max_ms
+FalkorDB,SNAP soc-Pokec subset,point_lookup,100,3.008,4.600,1.979,7.280
+FalkorDB,SNAP soc-Pokec subset,one_hop_traversal,100,3.067,4.497,2.215,8.231
+FalkorDB,SNAP soc-Pokec subset,two_hop_traversal,100,3.771,14.153,2.093,151.379
+FalkorDB,SNAP soc-Pokec subset,three_hop_traversal,100,3.342,6.168,1.981,16.187
+FalkorDB,SNAP soc-Pokec subset,aggregation,100,3.217,5.416,1.840,8.456

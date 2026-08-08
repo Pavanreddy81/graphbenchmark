@@ -1,0 +1,2 @@
+database,threads,operations,successful,failed,duration_seconds,throughput,p50_ms,p95_ms
+FalkorDB,10,500,500,0,1.767,283.043,18.372,164.475
